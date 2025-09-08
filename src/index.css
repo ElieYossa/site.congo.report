@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    @apply select-none;
+    /* Appliquer la classe select-none de Tailwind */
+    font-family: 'Noto Sans', sans-serif;
+    background-color: #f0f0f0;
+    /* Couleur de fond */
+}
+
+* {
+    -webkit-user-select: none;
+    /* Désactiver la sélection pour tous les éléments */
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    font-family: 'Noto Sans', sans-serif;
+}
+
+@keyframes fadeInAnimation {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fadeIn {
+    animation: fadeInAnimation 0.2s ease-out forwards;
+}
+

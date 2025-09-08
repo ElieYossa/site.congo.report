@@ -1,0 +1,31 @@
+/* Optionnel: dans votre fichier CSS global si besoin de plus de style pour le mode "ligne" */
+@media (max-width: 639px) { /* Inférieur au point de rupture 'sm' de Tailwind */
+    .responsive-table tbody tr {
+      /* display: block; Tailwind le fait déjà avec 'block' */
+      margin-bottom: 1rem;
+      border-bottom-width: 2px; /* Pour séparer clairement les "cartes" de lignes */
+      border-color: #e5e7eb; /* light gray */
+      padding-bottom: 0.5rem;
+    }
+    .dark .responsive-table tbody tr {
+      border-color: #374151; /* dark gray */
+    }
+    .responsive-table td {
+      /* display: block; Tailwind le fait déjà */
+      text-align: right; /* Aligner la donnée à droite */
+      padding-left: 50%; /* Créer de l'espace pour le label à gauche */
+      position: relative;
+    }
+    .responsive-table td .sm\:hidden { /* Le label */
+      position: absolute;
+      left: 0.75rem; /* px-3 */
+      top: 0.75rem; /* py-3 */
+      white-space: nowrap;
+      text-align: left;
+      width: calc(50% - 1rem); /* Ajuster pour que le label ne dépasse pas */
+    }
+    .responsive-table td:last-child { /* La cellule d'action */
+      text-align: center; /* Centrer le bouton MoreVertical sur mobile */
+      padding-left: 0.75rem;
+    }
+  }
